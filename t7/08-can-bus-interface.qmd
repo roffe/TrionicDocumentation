@@ -4,8 +4,8 @@ Interfacing with the Trionic T7 unit through the CAN bus is possible.
 
 ## General information
 
-Chip used on Trionic side: Intel AN825257\
-Communication speed used: 615 Kbit/s
+Chip used on Trionic side: Intel AN82527\
+Communication speed used: 500 Kbit/s
 
 The most frequently used interface for this is the Lawicel CANUSB interface that can be found on [www.canusb.com](http://www.canusb.com).
 This interface can convert CAN signals onto you USB port and vice versa.
