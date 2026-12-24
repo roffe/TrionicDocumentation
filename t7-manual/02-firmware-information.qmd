@@ -1,7 +1,8 @@
 # Firmware information
 
 Actions → Firmware information lets you see and alter the settings stored in the current binary file.
-Ok writes the changes and updates the checksum, Cancel leaves the file alone.
+Save to file writes the changes to the open file right away and updates the checksum, Cancel leaves the file alone.
+To keep the original as it was, make a copy with File → Save as... first and open that one.
 
 ![Actions → Firmware information on a T7](../txsuite/images/t7/firmware.png){#fig-firmware-t7 width=60%}
 

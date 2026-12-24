@@ -2,8 +2,9 @@
 
 Actions → Firmware information, T5Suite's Trionic options, allows you to view and modify a lot of parameters in the ECU.
 They are stored in the binary: the flags of the program mode (Pgm_mod!) and the markers TxSuite keeps in the file's footer.
-Ok writes them, as transactions in a project, and updates the checksum.
+Save to file writes them to the open file right away, as transactions in a project, and updates the checksum.
 Cancel leaves the file alone.
+To keep the original as it was, make a copy with File → Save as... first and open that one.
 
 ![Actions → Firmware information on a T5](../txsuite/images/t5/firmware.png){#fig-firmware-t5 width=100%}
 

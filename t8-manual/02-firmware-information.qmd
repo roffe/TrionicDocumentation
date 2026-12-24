@@ -1,7 +1,8 @@
 # Firmware information
 
 Actions → Firmware information shows the information stored in the current binary file.
-Ok writes the changes and checks the checksum the way opening a file does, Cancel leaves the file alone.
+Save to file writes the changes to the open file right away and checks the checksum the way opening a file does, Cancel leaves the file alone.
+To keep the original as it was, make a copy with File → Save as... first and open that one.
 In a project the changes are transactions in the project's log.
 
 ![Actions → Firmware information on a T8](../txsuite/images/t8/firmware.png){#fig-firmware-t8 width=60%}
@@ -27,7 +28,7 @@ Chassis ID
 :   Vehicle Identification Number (VIN) for the current binary file.
     Should match your car's VIN number.
     Double-click the Chassis ID or Serial number caption to change the VIN and immobilizer code.
-    Clear empties the VIN, Ok writes it.
+    Clear empties the VIN, Save to file writes it.
     Actions → VIN decoder decodes it.
 
 Programming device, Programmer name and Release date

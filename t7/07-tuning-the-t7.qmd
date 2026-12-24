@@ -304,7 +304,7 @@ You can select the variables you want the SID to display with Actions → SID in
 ![](images/txsuite/sid-information.png){width=100%}
 
 Also, the software should be opened to be able to view the selected data on the SID.
-This is done in Actions → Firmware information: tick Open SID info and click Ok.
+This is done in Actions → Firmware information: tick Open SID info and click Save to file.
 
 ![](images/txsuite/firmware-information.png){width=60%}
 
